@@ -1,1 +1,1 @@
-You can install Cobra by downloading "install.bat" and nothing else.
+You can install Cobra by downloading "install.bat" and that's it. No need to clone entire Git
