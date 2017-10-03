@@ -1,0 +1,1 @@
+Right now there isn't an official installation method.
