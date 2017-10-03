@@ -1,1 +1,1 @@
-Right now there isn't an official installation method.
+You can install Cobra by downloading "install.bat" and nothing else.
